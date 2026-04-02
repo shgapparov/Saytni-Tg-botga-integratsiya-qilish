@@ -1,0 +1,175 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-image: url('./hexagon.svg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+form {
+    max-width: 500px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.103);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgb(0, 157, 255);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 0px 20px;
+}
+
+input {
+    width: 100%;
+    margin: 10px 0px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    outline: none;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.103);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgb(0, 157, 255);
+    font-size: 15px;
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    margin: 10px 0px;
+    outline: none;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.103);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgb(0, 157, 255);
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 8px 20px;
+    border-radius: 10px;
+    color: white;
+    border: none;
+    background-color: rgba(0, 98, 255, 0.103);
+    backdrop-filter: blur(10px);
+    font-size: 20px;
+}
+
+input::placeholder {
+    color: rgb(164, 181, 194);
+}
+
+textarea::placeholder {
+    color: rgb(164, 181, 194);
+}
+
+input:focus {
+    border: 2px solid rgb(255, 255, 255);
+}
+
+textarea:focus {
+    border: 2px solid rgb(255, 255, 255);
+}
+
+
+
+
+
+
+.xabar-con {
+    max-width: 350px;
+    width: 100%;
+    top: 20px;
+    right: 20px;
+    position: fixed;
+}
+
+.item {
+    background-color: #fff;
+    padding: 15px 20px;
+    width: 100%;
+    margin: 10px 0px;
+    font-size: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    animation: kirish 1s ease, chiqish 1s ease 3s;
+}
+
+.item::after{
+    content: "";
+    width: 98%;
+    height: 4px;
+    bottom: 0;
+    left: 0px;
+    
+    background-color: #fff;
+    position: absolute;
+   
+    animation: chiziq 4s linear;
+}
+
+.error {
+    background-color: red;
+    color: white;
+}
+.success{
+background-color: rgb(7, 209, 7);
+color: #fff;
+}
+.info{
+    background-color: rgb(42, 105, 201);
+    color: #fff;
+}
+.tel{
+    background-color: rgb(190, 228, 18);
+    color: #fff;
+}
+
+
+
+
+@keyframes kirish {
+    from {
+        transform: translate(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translate(0%);
+        opacity: 1;
+    }
+}
+@keyframes chiqish {
+    from {
+        transform: translate(0%);
+        opacity: 1;
+    }
+
+    to {
+        transform: translate(100%);
+        opacity: 0;
+    }
+}
+@keyframes chiziq{
+    0%{
+        width: 100%;
+        
+    }
+    85%{
+        width: 0%;
+    }
+    100%{
+        width: 0%;
+    }
+}
