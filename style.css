@@ -25,6 +25,10 @@ form {
     padding: 20px;
     border-radius: 10px;
     margin: 0px 20px;
+    text-align: center;
+}
+form h3{
+    color: #008cff;
 }
 
 input {
